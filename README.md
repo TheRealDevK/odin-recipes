@@ -1,0 +1,1 @@
+This project is to practice my understanding of HTML/CSS/JS.
